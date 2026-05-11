@@ -1,0 +1,20 @@
+{
+  "Name": "DejaVu",
+  "Family": "DejaVu Sans",
+  "Regular": {
+    "File": "DejaVuSans.ttf",
+    "Type": "TrueType"
+  },
+  "Bold": {
+    "File": "DejaVuSans.ttf",
+    "Type": "TrueType"
+  },
+  "Italic": {
+    "File": "DejaVuSans.ttf",
+    "Type": "TrueType"
+  },
+  "BoldItalic": {
+    "File": "DejaVuSans.ttf",
+    "Type": "TrueType"
+  }
+}
